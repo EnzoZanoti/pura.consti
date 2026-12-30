@@ -1,5 +1,5 @@
 # pura.consti
-
+```mermaid
 flowchart TD
     subgraph Fontes ["1. Coleta de Dados (Extração)"]
         A[Plano de Governo - TSE] -->|Extração Manual ou Python| B[(Tabela: Propostas)]
@@ -17,3 +17,4 @@ flowchart TD
         G --> H[Arquivos JSON / CSV<br/>ou Banco SQLite]
         H --> I[Site / Dashboard Interativo<br/>GitHub Pages ou Streamlit]
     end
+'''
