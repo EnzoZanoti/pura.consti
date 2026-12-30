@@ -17,4 +17,4 @@ flowchart TD
         G --> H[Arquivos JSON / CSV<br/>ou Banco SQLite]
         H --> I[Site / Dashboard Interativo<br/>GitHub Pages ou Streamlit]
     end
-'''
+
